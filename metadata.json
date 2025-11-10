@@ -1,0 +1,7 @@
+{
+  "name": "AI PDV Asistent za Iznajmljivače",
+  "description": "AI asistent koji pomaže privatnim iznajmljivačima u Hrvatskoj izračunati PDV na temelju Booking.com računa i generira upute za ispunjavanje PDV i PDV-S obrazaca.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
